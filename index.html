@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cambios Físicos y Químicos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="sidebar">
+    <h2>Teoría</h2>
+    <p><strong>Cambio físico:</strong><br>
+    La materia cambia de forma o estado, pero sigue siendo la misma sustancia.</p>
+
+    <p><strong>Cambio químico:</strong><br>
+    Se forma una sustancia nueva con propiedades distintas.</p>
+</div>
+
+<div id="main">
+    <h1>Cambios Físicos y Químicos</h1>
+    <p class="intro">Lee cada caso y elige la respuesta correcta.</p>
+
+    <div id="casoActual"></div>
+
+    <div id="feedback"></div>
+
+    <button id="siguiente" onclick="siguienteCaso()" style="display:none;">Siguiente</button>
+
+    <div id="resultadoFinal"></div>
+
+    <button id="reiniciar" onclick="reiniciarActividad()">Reiniciar actividad</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
